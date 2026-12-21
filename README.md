@@ -1,3 +1,12 @@
+## Baixar o instalador (Windows)
+
+**[Baixar o Setup.exe](https://github.com/Rede-Especialistas/rustyfiles/releases/download/central-v1.0.0/Setup.exe)**: instala o rustyfiles, o HyperDownload e o inalterm nas versões revisadas, com conferência sha256 e preparo da extensão do Chrome.
+
+sha256: `20df548a5393193731d1a47bafce3813b1f53c5d5365aebac7d135bdda8eeb97`
+O arquivo não tem assinatura digital; se o Windows mostrar o aviso do SmartScreen, use Mais informações > Executar assim mesmo.
+
+---
+
 <p align="center"><img src="assets/hyperdownload-256.png" width="112" alt="HyperDownload"></p>
 
 <h1 align="center">HyperDownload</h1>
